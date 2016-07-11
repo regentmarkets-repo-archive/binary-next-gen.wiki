@@ -1,4 +1,4 @@
-## Mobile App
+## Prepare Your Environment
 
 ```
 npm install -g cordova
@@ -6,6 +6,8 @@ cordova platform add ios --save
 cordova platform add android --save
 npm install -g code-push-cli
 ```
+
+## Push an Update
 
 Login to code-push
 
