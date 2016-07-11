@@ -1,4 +1,4 @@
-## To run project
+## Run Project
 
 ```
 git clone https://github.com/binary-com/binary-next-gen.git
@@ -7,16 +7,18 @@ npm start
 ```
 Then open localhost:3000 in a browser
 
-## To update to latest version
+## Update to Latest Version
 
 ```
 git pull
 npm update (may need sudo)
 ```
 
-## Deploy new web version
+## Deploy New Web Version
 
 We build with [Gulp](http://gulpjs.com/) and deploy to [GitHub Pages](https://pages.github.com/)
+
+Only accounts with push access of the repo can publish.
 
 ```
 cd build
