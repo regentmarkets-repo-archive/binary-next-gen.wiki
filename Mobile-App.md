@@ -8,24 +8,33 @@ npm install -g code-push-cli
 ```
 
 
-## Running the App - iOS Emulator
-```
-cordova build ios
-```
-then after success,
+## Run the App in an iOS Emulator
+
+You need an OSX machine with XCode installed
 
 ```
+cordova build ios
 cordova run ios
 ```
 
-the above command apply for other platforms, simply replace ios for the platform name.
+## Run the App in an Android Emulator
 
+You need JDK + Android SDK + emulator images installed
+
+```
+cordova build android
+cordova run android
+```
+
+For other platforms, replace ios for the platform name.
 
 ## Build new mobile app version
 
-Use [PhoneGap Build](https://build.phonegap.com/)
-
-Then [Install Shared Apps](https://build.phonegap.com/apps/1774436/share)
+```
+cordova build android
+jarsigner -verbose -sigalg SHA1withRSA -digestalg SHA1 -keystore tick-trade-key.keystore ./platforms/android/build/outputs/apk/android-release-unsigned.apk TickTrade
+zipalign -v 4 ./platforms/android/build/outputs/apk/android-release-unsigned.apk ./platforms/android/build/outputs/apk/android-release-aligned.apk
+```
 
 ## Publish an Update
 
