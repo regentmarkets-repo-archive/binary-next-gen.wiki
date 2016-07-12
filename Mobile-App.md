@@ -28,10 +28,10 @@ cordova run android
 
 For other platforms, replace ios for the platform name.
 
-## Build new mobile app version
+## Prepare a release binary
 
 ```
-cordova build android
+cordova build --release android
 jarsigner -verbose -sigalg SHA1withRSA -digestalg SHA1 -keystore tick-trade-key.keystore ./platforms/android/build/outputs/apk/android-release-unsigned.apk TickTrade
 ~/Library/Android/sdk/build-tools/24.0.0/zipalign -v 4 ./platforms/android/build/outputs/apk/android-release-unsigned.apk ./platforms/android/build/outputs/apk/android-release-aligned.apk
 ```
