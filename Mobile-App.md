@@ -38,24 +38,23 @@ jarsigner -verbose -sigalg SHA1withRSA -digestalg SHA1 -keystore tick-trade-key.
 
 ## Publish an Update
 
-Login to code-push
+#### Login to code-push
 
 ```
 code-push login
 ```
 
-List our apps:
+#### List apps
 
 ```
 code-push app ls
 ```
 
-[code-push cli](https://microsoft.github.io/code-push/docs/cli.html)
-
-[code-push and cordova](https://github.com/Microsoft/cordova-plugin-code-push#how-does-it-work)
-
-[Cordova Plugins](https://cordova.apache.org/docs/en/latest/guide/cli/#add-plugins)
-
+#### Publish update
+```
+code-push release-cordova binary-next-gen-android android
+code-push release-cordova binary-next-gen-ios ios
+```
 
 ## Build new desktop app version
 
