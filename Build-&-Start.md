@@ -25,3 +25,13 @@ cd build
 npm install or npm update (may need sudo)
 gulp deploy
 ```
+
+
+## Deploy for QA testing 
+
+```
+gulp deploy-test --appId 1256
+```
+
+The appId is configurable so that OAuth redirect works correctly.
+To register new app id, go here https://developers.binary.com/applications/
