@@ -7,8 +7,11 @@
 ### Installing XCode
 1. Xcode can be install from AppStore.
 2. After installation, run 
-  > `xcode-select --install`
-  > `npm install -g ios-sim`
-  > `npm install -g ios-deploy`
+
+```
+> xcode-select --install
+> npm install -g ios-sim
+> npm install -g ios-deploy
+```
 
 TO be continued...
