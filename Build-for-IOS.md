@@ -5,7 +5,7 @@
 - the iOS 8 SDK (should be included with Xcode)
 
 ### Installing XCode
-1. Xcode can be install from AppStore.
+1. Xcode can be installed from App Store
 2. After installation, run 
 
 ```
