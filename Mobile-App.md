@@ -1,3 +1,5 @@
+[Submit Apache Cordova Applications for iOS and Android to the Apple App Store & Google Play](http://www.9bitstudios.com/2016/01/submit-apache-cordova-applications-for-ios-and-android-to-the-apple-app-store-google-play/)
+
 ## Prepare Your Environment
 
 ```
