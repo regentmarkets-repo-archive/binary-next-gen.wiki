@@ -67,6 +67,7 @@ npm i electron-prebuilt -g
 brew install gnu-tar libicns graphicsmagick
 electron
 `
+
 Note: To build new windows installer on MAC you must have mono, wine installed using the commands below.
 
 `brew install wine --without-x11
