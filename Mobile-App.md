@@ -74,8 +74,6 @@ brew install mono```
 
 Note: To build new linux installer on MAC you must have gnu-tar, libicns, graphicsmagick, xz installed. Please run the command below.
 
-```
-brew install gnu-tar libicns graphicsmagick xz
-```
+```brew install gnu-tar libicns graphicsmagick xz```
 
 For better explanation , please refer [here](https://github.com/electron-userland/electron-builder/wiki/Multi-Platform-Build)
