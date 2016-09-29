@@ -124,7 +124,7 @@ Note:  This tut is taken from [9bitstudios](http://www.9bitstudios.com/2016/01/s
 
 ####Configuring & Packaging Project in Xcode
 
-After going through the above stages, its time to configure and package your .ipa in xcode. There is a clear detail on how this on [http://www.9bitstudios.com/2016/01/submit-apache-cordova-applications-for-ios-and-android-to-the-apple-app-store-google-play/#Configuring & Packaging Project in Xcode](xcode config). To summarised the steps,
+After going through the above stages, its time to configure and package your .ipa in xcode. There is a clear detail on how this on [9bit studios](http://www.9bitstudios.com/2016/01/submit-apache-cordova-applications-for-ios-and-android-to-the-apple-app-store-google-play/#Configuring & Packaging Project in Xcode). To summarised the steps,
 
 * Adding a distribution configuration under the project tab.
 * Setting code signing identity for both project and deployment target.
@@ -132,7 +132,7 @@ After going through the above stages, its time to configure and package your .ip
 * Select 'Generic IOS Device' as your destination. And then finally.
 * Select Product from the Menu > Then 'Archive' .
 
-A more detailed explanation of this step with shots is available on [http://www.9bitstudios.com/2016/01/submit-apache-cordova-applications-for-ios-and-android-to-the-apple-app-store-google-play/#Configuring & Packaging Project in Xcode](xcode 9bit studio)
+A more detailed explanation of this step with shots is available at [9bitstudios](http://www.9bitstudios.com/2016/01/submit-apache-cordova-applications-for-ios-and-android-to-the-apple-app-store-google-play/#Configuring & Packaging Project in Xcode)
 
 Note: You would be prompted with message asking if you want to sign using your key. Select the right key and click ok.   
 
