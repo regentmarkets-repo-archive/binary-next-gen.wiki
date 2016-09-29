@@ -131,7 +131,10 @@ After going through the above stages, its time to configure and package your .ip
 * Select the Target > General tab > Deployment Info. Check Hide status bar, Requires fullscreen . For device orientations , select Portrait, upside down for universal and iphone devices. Select all the four options for ipad device .
 * Select 'Generic IOS Device' as your destination. And then finally.
 * Select Product from the Menu > Then 'Archive' .
- 
+
+A more detailed explanation of this step with shots is available on [http://www.9bitstudios.com/2016/01/submit-apache-cordova-applications-for-ios-and-android-to-the-apple-app-store-google-play/#Configuring & Packaging Project in Xcode](xcode 9bit studio)
+
+Note: You would be prompted with message asking if you want to sign using your key. Select the right key and click ok.   
 
 ## Build new desktop app version
 
@@ -154,7 +157,7 @@ Note: To build new linux installer on MAC you must have gnu-tar, libicns, graphi
 
 For better explanation , please refer [here](https://github.com/electron-userland/electron-builder/wiki/Multi-Platform-Build)
 
-###build .dmg and squirrel windows installer
+### Build .dmg and squirrel windows installer
 
 After you prepare your machine from the explanation above, its time to build the windows, linux and mac installers. to achieve this, simply run
 
