@@ -99,7 +99,32 @@ Next , you would need an ios distributing certificate .The creating IOS distribu
 
 That is all that we need to do for creating an iOS Distribution Certificate. This tutorial is taken from [9bitstudio](http://www.9bitstudios.com/2016/01/submit-apache-cordova-applications-for-ios-and-android-to-the-apple-app-store-google-play/) . You can refer [9bitstudios](http://www.9bitstudios.com/2016/01/submit-apache-cordova-applications-for-ios-and-android-to-the-apple-app-store-google-play/) for better explanation
 
+####Creating an App ID in Developer Center
 
+Once you have created an IOS Distribution Cert, what comes next is App ID .  The App ID is a unique identifier key that the App Store will use to differentiate it from other apps. Example, on our app store we have ticktrade and many more mobile apps. Each and every one of this apps have a unique Id or identifier on the store . This identifier is created once and this have been created for next-gen . You don't need to create another one.
+
+####Creating an iOS Provisioning Profile in Developer Center
+
+provisioning profile is very important in IOS submission without which an ipa cannot be submitted to the store. 
+
+You may not need to recreate this step for one has been created. You need to download a the existing provision profile though or where not available , create one as detailed below.
+
+* Back in the developer center, Under the “Provisioning Profiles” section in the “Certificates, Identifiers & Profiles” screen click on “Distribution.” Click on the “+” button to create a new provisioning profile. In the next section scroll down and choose “App Store” to create a distribution provisioning profile to submit your app to the App Store and click on “Continue”.
+
+![Provisioning prof 1](http://www.9bitstudios.com/wp-content/uploads/iOS-submission-6.png)
+
+* Next you can create a name for the profile. You can put whatever you want in here, the name of your organization or the name of your application.
+
+![Prov prof 2](http://www.9bitstudios.com/wp-content/uploads/iOS-submission-7.png)
+
+* After you have chosen something click on the “Generate” button. This will take you to a screen where you can download your iOS Provisioning Profile. Download this .mobileprovision file and save it somewhere on your computer.
+* Now go to the location where you downloaded this provisioning profile. Double click on it and choose the “Add to Library” option to add this profile to the iPhone configuration utility.
+
+Note:  This tut is taken from [9bitstudios](http://www.9bitstudios.com/2016/01/submit-apache-cordova-applications-for-ios-and-android-to-the-apple-app-store-google-play/)
+
+####Configuring & Packaging Project in Xcode
+
+After going through the above stages, its time to configure and package your .ipa in xcode. 
 
 ## Build new desktop app version
 
