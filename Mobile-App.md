@@ -78,3 +78,13 @@ Note: To build new linux installer on MAC you must have gnu-tar, libicns, graphi
 `brew install gnu-tar libicns graphicsmagick xz`
 
 For better explanation , please refer [here](https://github.com/electron-userland/electron-builder/wiki/Multi-Platform-Build)
+
+###build .dmg and squirrel windows installer
+
+After you prepare your machine from the explanation above, its time to build the windows, linux and mac installers. to achieve this, simply run
+
+`npm run dist `
+
+The above command generate the desired .dmg , .exe etc in their respective folders. Check inside the dist folder and you would have access to these files. Alternatively , you can run 
+
+`npm run all ` which generate the electron releases and the mobile builds. 
