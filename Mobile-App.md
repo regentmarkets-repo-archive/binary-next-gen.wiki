@@ -124,7 +124,14 @@ Note:  This tut is taken from [9bitstudios](http://www.9bitstudios.com/2016/01/s
 
 ####Configuring & Packaging Project in Xcode
 
-After going through the above stages, its time to configure and package your .ipa in xcode. 
+After going through the above stages, its time to configure and package your .ipa in xcode. There is a clear detail on how this on [http://www.9bitstudios.com/2016/01/submit-apache-cordova-applications-for-ios-and-android-to-the-apple-app-store-google-play/#Configuring & Packaging Project in Xcode](xcode config). To summarised the steps,
+
+* Adding a distribution configuration under the project tab.
+* Setting code signing identity for both project and deployment target.
+* Select the Target > General tab > Deployment Info. Check Hide status bar, Requires fullscreen . For device orientations , select Portrait, upside down for universal and iphone devices. Select all the four options for ipad device .
+* Select 'Generic IOS Device' as your destination. And then finally.
+* Select Product from the Menu > Then 'Archive' .
+ 
 
 ## Build new desktop app version
 
