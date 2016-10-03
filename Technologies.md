@@ -1,6 +1,6 @@
 ## Technologies Used
 
-* [React](https://facebook.github.io/react/) - the framework
+* [React](https://facebook.github.io/react/) - the framework. For further information, see [How React is used in Next-Gen](https://binary-com.github.io/binary-next-gen-technical-presentation/)
 * [React Router](https://github.com/rackt/react-router) - for routing, mapping urls to views
 * [Redux](https://github.com/rackt/redux) - state management
 * [Reselect](https://github.com/rackt/reselect) - data selection and computation
