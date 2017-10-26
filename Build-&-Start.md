@@ -1,9 +1,9 @@
 ## Run Project
-
+*Note: if any of the yarn commands do not work, try prepend `sudo` to the command*
 ```
 git clone https://github.com/binary-com/binary-next-gen.git
-npm install or sudo npm install
-npm start
+yarn install
+yarn start
 ```
 Then open localhost:3000 in a browser
 
@@ -11,7 +11,7 @@ Then open localhost:3000 in a browser
 
 ```
 git pull
-npm update (may need sudo)
+yarn upgrade
 ```
 
 ## Deploy New Web Version
