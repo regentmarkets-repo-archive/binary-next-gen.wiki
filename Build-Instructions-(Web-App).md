@@ -1,4 +1,4 @@
-*The build instructions here are for the web app. If you are looking for build instructions for mobile applications, click here instead.*
+*The build instructions here are for the web app. If you are looking for build instructions for mobile app (iOS and Android, [click here instead](https://github.com/binary-com/binary-next-gen/wiki/Mobile-App-Build-Instructions-(iOS---Android)).*
 
 All commands require [yarn](https://yarnpkg.com) to be installed.
 
