@@ -1,3 +1,7 @@
+*The build instructions here are for the web app. If you are looking for build instructions for mobile applications, click here instead.*
+
+All commands require [yarn](https://yarnpkg.com) to be installed.
+
 ## Run Project
 *Note: if any of the yarn commands do not work, try prepend `sudo` to the command*
 ```
