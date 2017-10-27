@@ -1,3 +1,5 @@
+*The build instructions here are for the web app. If you are looking for build instructions for the web app, (click here instead)[https://github.com/binary-com/binary-next-gen/wiki/Build-Instructions-(Web-App)].*
+
 *If there are inconsistencies with the build instructions here and the one from the [official cordova docs](https://cordova.apache.org/docs/en/latest/), always favor the latter (and hopefully update the documentation here accordingly!).*
 
 As of this writing, versions are as follows:
