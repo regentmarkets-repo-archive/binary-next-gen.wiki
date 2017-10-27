@@ -28,9 +28,10 @@ rm -rf /usr/local/Caskroom/android-sdk
 rm /usr/local/share/android-sdk
 ```
  + You can find the android sdk directory from the sdk manager itself:
-![android-sdk-directory](https://bruceoutdoors.files.wordpress.com/2017/10/sdk-link-e1509091030583.png)
+
+   ![android-sdk-directory](https://bruceoutdoors.files.wordpress.com/2017/10/sdk-link-e1509091030583.png)
    
-   Your `~/.bash_profile` should look something like this (place your android SDK directory in ANDROID_HOME:
+   Your `~/.bash_profile` should look something like this (place your android SDK directory in `ANDROID_HOME`:
 ```
 export ANDROID_HOME=/Users/bruce/Library/Android/sdk/
 export PATH=${PATH}:${ANDROID_HOME}platform-tools:${ANDROID_HOME}tools
@@ -67,6 +68,10 @@ Now launch XCode (v9 as of this writing), go to `Preferences...` and add your ap
 
 ![binary-dev-xcode](https://bruceoutdoors.files.wordpress.com/2017/10/screen-shot-2017-10-27-at-3-07-50-pm-e1509090785600.png)
 
-Now run `yarn build:ios`, and select "Always Allow" when CodeSign prompts to access KeyChain. This will build the app file. If there are no failures, we are good to go.
+## Build & Deploy
+
+Because the ios build and run commands are pretty long, we run npm scripts instead.
+
+To build the app, run in project directory `yarn build:ios`, and select "Always Allow" when CodeSign prompts to access KeyChain. This will build the app file. If there are no failures, we are good to go.
 
 To build and deploy automatically, make sure your iOS device is plugged (make sure developer mode is turned on), and then run `yarn start:ios`.
