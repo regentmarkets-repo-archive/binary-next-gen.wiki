@@ -10,7 +10,7 @@ Prior to building for Cordova, be sure that you already built the binary webapp.
 
 Now you can choose either to build for android or iOS. Each of the following sections are self-contained. 
 
-# Build for Android 
+# Android 
 ## Setup
 If this is the first time you are building the app, add the android platform to Cordova:
 ```
