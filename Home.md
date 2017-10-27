@@ -1,9 +1,10 @@
-## Build Instructions 
- - [Web App](Build-Instructions-(Web-App))
- - [Cordova (iOS and Android)](Build-Instructions-(iOS-Android))
+## Getting Started
+ - [Build Instructions for Web App](Build-Instructions-(Web-App))
+ - [Build Instructions for Cordova (iOS and Android)](Build-Instructions-(iOS-Android))
 
-## [Technologies Used](Technologies)
+## Documentation
+ - [Technologies Used](Technologies)
+ - [Translation](i18n)
 
-## [i18n](i18n)
-
-## [Learning Resources](learning)
+## Misc
+ - [Learning Resources](learning)
