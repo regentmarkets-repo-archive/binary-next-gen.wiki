@@ -8,7 +8,7 @@ npm install -g cordova
 ```
 Prior to building for Cordova, be sure that you already built the binary webapp. You can do it by running `yarn build` in your project directory.
 
-Now you can choose either to build for android or iOS. Each of the following sections are self-contained. 
+Now you can choose either to build for Android or iOS. Each of the following sections are self-contained. 
 
 # Android 
 ## Setup
@@ -52,7 +52,7 @@ cordova run android --device
 
 # iOS
 ## Setup
-First, using your `binary.com` email (do not use your personal email!), you will need to register an [Apple ID](https://appleid.apple.com), followed by [apple developer ID](https://developer.apple.com/account/) with your `binary.com` email , and request your manager to add you to the apple developer team (just member access will do).
+First, using your `binary.com` email (*do not use your personal email!*), you will need to register an [Apple ID](https://appleid.apple.com), followed by [apple developer ID](https://developer.apple.com/account/), and request your manager to add you to Binary's apple developer team (just member access will do).
   
 If this is the first time you are building the app, add the iOS platform to Cordova:
 ```
