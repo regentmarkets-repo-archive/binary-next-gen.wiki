@@ -64,7 +64,7 @@ Validate that you have everything you need by running `cordova requirements ios`
 
 Now launch XCode (v9 as of this writing), go to `Preferences...` and add your apple ID. If you are in the binary apple developer team, you should see more than one teams. Make sure "Binary Investments (Europe) Ltd" is one of those teams.
 
-![binary-dev-xcode](https://bruceoutdoors.files.wordpress.com/2017/10/screen-shot-2017-10-27-at-3-07-50-pm.png)
+![binary-dev-xcode](https://bruceoutdoors.files.wordpress.com/2017/10/screen-shot-2017-10-27-at-3-07-50-pm-e1509090785600.png)
 
 Now run `yarn build:ios`, and select "Always Allow" when CodeSign prompts to access KeyChain. This will build the app file. If there are no failures, we are good to go.
 
