@@ -1,7 +1,12 @@
 *If there are inconsistencies with the build instructions here and the one from the [official cordova docs](https://cordova.apache.org/docs/en/latest/), always favor the latter (and hopefully update the documentation here accordingly!).*
 
-# Preliminaries
+As of this writing, versions are as follows:
+ - Cordova v7.0.1
+ - Android Studio v3.0
+ - XCode 9
+ - JDK 8
 
+# Preliminaries
 First, make sure Cordova is installed globally (you can test by typing `cordova -v`):
 ```
 npm install -g cordova
@@ -10,7 +15,7 @@ Prior to building for Cordova, be sure that you already built the binary webapp.
 
 Now you can choose either to build for Android or iOS. Each of the following sections are self-contained. 
 
-# Android 
+# Android
 ## Setup
 If this is the first time you are building the app, add the android platform to Cordova:
 ```
@@ -64,7 +69,7 @@ Now [install the requirements via the instructions in the official cordova docs]
 
 Validate that you have everything you need by running `cordova requirements ios` in the project directory.
 
-Now launch XCode (v9 as of this writing), go to `Preferences...` and add your apple ID. If you are in the binary apple developer team, you should see more than one teams. Make sure "Binary Investments (Europe) Ltd" is one of those teams.
+Now launch XCode, go to `Preferences...` and add your apple ID. If you are in the binary apple developer team, you should see more than one teams. Make sure "Binary Investments (Europe) Ltd" is one of those teams.
 
 ![binary-dev-xcode](https://bruceoutdoors.files.wordpress.com/2017/10/screen-shot-2017-10-27-at-3-07-50-pm-e1509090785600.png)
 
