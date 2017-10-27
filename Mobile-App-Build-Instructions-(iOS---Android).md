@@ -28,7 +28,8 @@ rm -rf /usr/local/Caskroom/android-sdk
 rm /usr/local/share/android-sdk
 ```
  + You can find the android sdk directory from the sdk manager itself:
-![android-sdk-directory](https://bruceoutdoors.files.wordpress.com/2017/10/sdk-link-e1509090920680.png)
+![android-sdk-directory](https://bruceoutdoors.files.wordpress.com/2017/10/sdk-link-e1509091030583.png)
+   
    Your `~/.bash_profile` should look something like this (place your android SDK directory in ANDROID_HOME:
 ```
 export ANDROID_HOME=/Users/bruce/Library/Android/sdk/
