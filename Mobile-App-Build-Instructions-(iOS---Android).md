@@ -6,6 +6,8 @@ First, make sure Cordova is installed globally (you can test by typing `cordova 
 ```
 npm install -g cordova
 ```
+Prior to building for Cordova, be sure that you already built the binary webapp. You can do it by running `yarn build` in your project directory.
+
 Now you can choose either to build for android or iOS. Each of the following sections are self-contained. 
 
 # Build for Android 
@@ -18,6 +20,7 @@ This will create a `platform/android` folder in your project repository.
 
 Now some notes before you [install the requirements](https://cordova.apache.org/docs/en/latest/guide/platforms/android/index.html#installing-the-requirements):
  + Install JDK 8 - as of this writing JDK 9 is NOT supported!
+ + Make sure the API level for the SDK you choose is supported ([check here](https://cordova.apache.org/docs/en/latest/guide/platforms/android/index.html#requirements-and-support)) by the version of cordova you are using.
  + If you have installed android-sdk via brew, you need to uninstall it or it will conflict with android studio. To uninstall the brew version of android-sdk, enter to terminal:
 ```
 rm -rf /usr/local/Cellar/android-sdk
@@ -25,7 +28,7 @@ rm -rf /usr/local/Caskroom/android-sdk
 rm /usr/local/share/android-sdk
 ```
  + You can find the android sdk directory from the sdk manager itself:
-![android-sdk-directory](https://bruceoutdoors.files.wordpress.com/2017/10/sdk-link.png)
+![android-sdk-directory](https://bruceoutdoors.files.wordpress.com/2017/10/sdk-link.png | width=400)
    Your `~/.bash_profile` should look something like this (place your android SDK directory in ANDROID_HOME:
 ```
 export ANDROID_HOME=/Users/bruce/Library/Android/sdk/
@@ -34,8 +37,6 @@ export PATH=${PATH}:${ANDROID_HOME}platform-tools:${ANDROID_HOME}tools
  + Once you successfully installed everything, be sure to run `cordova requirements android` in your project directory to check that you have all the required dependencies installed.
 
 ## Build & Deploy
-Prior to building for Cordova, be sure that you already built the binary webapp. You can do it by running `yarn build` in your project directory.
-
 Now you can build by running the following command in your project directory:
 ```
 cordova build android
@@ -48,5 +49,23 @@ cordova run android --device
 ```
 
 # iOS
+## Setup
+First, using your `binary.com` email (do not use your personal email!), you will need to register an [Apple ID](https://appleid.apple.com), followed by [apple developer ID](https://developer.apple.com/account/) with your `binary.com` email , and request your manager to add you to the apple developer team (just member access will do).
+  
+If this is the first time you are building the app, add the iOS platform to Cordova:
+```
+cordova platform add ios
+```
+This will create a `platform/ios` folder in your project repository.
 
-*TODO...*
+Now [install the requirements via the instructions in the official cordova docs](https://cordova.apache.org/docs/en/latest/guide/platforms/ios/index.html#installing-the-requirements).
+
+Validate that you have everything you need by running `cordova requirements ios` in the project directory.
+
+Now launch XCode (v9 as of this writing), go to `Preferences...` and add your apple ID. If you are in the binary apple developer team, you should see more than one teams. Make sure "Binary Investments (Europe) Ltd" is one of those teams.
+
+![binary-dev-xcode](https://bruceoutdoors.files.wordpress.com/2017/10/screen-shot-2017-10-27-at-3-07-50-pm.png)
+
+Now run `yarn build:ios`, and select "Always Allow" when CodeSign prompts to access KeyChain. This will build the app file. If there are no failures, we are good to go.
+
+To build and deploy automatically, make sure your iOS device is plugged (make sure developer mode is turned on), and then run `yarn start:ios`.
